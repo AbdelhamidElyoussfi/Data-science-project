@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "selected_both": "rate_vix",
+  "maximum_absolute_differences": {
+    "validation": 5.329070518200751e-15,
+    "test_metrics": 5.329070518200751e-15,
+    "predictions_all": 4.440892098500626e-14,
+    "coefficients": 1.6853185513809876e-11,
+    "predictions_selected": 4.4372505669798556e-11
+  },
+  "max_absolute_difference": 4.4372505669798556e-11
+}

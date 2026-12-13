@@ -1,0 +1,11 @@
+{
+  "selected": "rate_vix",
+  "features": [
+    "dUS10Y",
+    "dVIX"
+  ],
+  "cv_n": 57,
+  "cv_first": "2018-01",
+  "cv_last": "2022-09",
+  "test_used_for_selection": false
+}
